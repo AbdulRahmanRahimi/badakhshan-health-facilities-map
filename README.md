@@ -6,6 +6,8 @@ The facilities range from sub-health centres and basic and comprehensive health 
 
 **Live demo:** https://mapping-project-ngo.vercel.app
 
+![Badakhshan Health Facilities Map screenshot](docs/screenshot.jpg)
+
 ## Features
 
 - **Facility map** with marker clustering and a clickable legend to show or hide facility types
