@@ -12,7 +12,7 @@ The facilities range from sub-health centres and basic and comprehensive health 
 - **District analysis** with Turf.js: point-in-polygon matching of facilities to districts, dissolved and unioned coverage areas, centroids and distances
 - **District summary**: click a district to see its totals, such as villages covered
 - **Search** that flies to a facility and opens its popup, plus filter chips that can be removed one by one
-- **Basemaps**: Carto Light, OpenStreetMap and Esri satellite imagery
+- **Basemaps**: Esri light gray, OpenStreetMap and Esri satellite imagery
 - Collapsible control panels and a reset view button
 
 ## Tech stack

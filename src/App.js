@@ -650,7 +650,7 @@ function ControlDrawer({
                 fontWeight: 800,
               }}
             >
-              <option value="carto">Carto Light (recommended)</option>
+              <option value="carto">Light gray (recommended)</option>
               <option value="osm">OpenStreetMap</option>
               <option value="satellite">Satellite (Esri)</option>
             </select>
@@ -1452,8 +1452,8 @@ export default function App() {
       };
     }
     return {
-      url: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
-      attrib: "&copy; OpenStreetMap &copy; CARTO",
+      url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+      attrib: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors",
     };
   }, [basemap]);
 
